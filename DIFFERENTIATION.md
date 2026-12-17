@@ -6,5 +6,5 @@ Each of the 34 parent outcomes and 80 lettered or Roman-numeral sub-outcomes has
 
 Digital ideas describe possible resources. In practice, learners may use hints or get feedback after attempting a step. An independent check should hide hints, answers and feedback during the attempt, with release controlled by the teacher. This companion does not collect results or implement a test engine.
 
-- [Original Well Connected Junior Cycle learning outcomes](https://ronandownes.github.io/lojcmaths/)
+- [Original Well Connected Junior Cycle learning outcomes](https://ronandownes.github.io/jcmaths/specification/)
 - [Official Junior Cycle Mathematics learning outcomes](https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/)
